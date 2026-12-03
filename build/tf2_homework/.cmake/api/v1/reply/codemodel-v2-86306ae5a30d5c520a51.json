@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-d8dbfc10c5fd36c1cc99.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "tf2_homework",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "dynamic_tf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dynamic_tf-bc3658963b52e5f8d73c.json",
+					"name" : "dynamic_tf",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "listener_tf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-listener_tf-dc5d60d81d1dec384712.json",
+					"name" : "listener_tf",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "static_tf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-static_tf-d0c29731f0ecc1187ee6.json",
+					"name" : "static_tf",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tf2_homework_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tf2_homework_uninstall-f7ea51db7c173930c87c.json",
+					"name" : "tf2_homework_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c355c898e65ce95551cf.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/mios/tf2_homework/build/tf2_homework",
+		"source" : "/home/mios/tf2_homework"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

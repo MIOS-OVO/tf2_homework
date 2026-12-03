@@ -1,0 +1,73 @@
+[0.007s] Invoking command in '/home/mios/tf2_homework/build/tf2_homework': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mios/tf2_homework -DCMAKE_INSTALL_PREFIX=/home/mios/tf2_homework/install/tf2_homework
+[0.095s] -- The C compiler identification is GNU 11.4.0
+[0.179s] -- The CXX compiler identification is GNU 11.4.0
+[0.187s] -- Detecting C compiler ABI info
+[0.234s] -- Detecting C compiler ABI info - done
+[0.237s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.237s] -- Detecting C compile features
+[0.237s] -- Detecting C compile features - done
+[0.238s] -- Detecting CXX compiler ABI info
+[0.274s] -- Detecting CXX compiler ABI info - done
+[0.277s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.277s] -- Detecting CXX compile features
+[0.277s] -- Detecting CXX compile features - done
+[0.281s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.348s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.401s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[0.436s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.439s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.445s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.451s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.461s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.485s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.487s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.526s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.538s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.557s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.565s] -- Looking for pthread.h
+[0.609s] -- Looking for pthread.h - found
+[0.610s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.642s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.642s] -- Found Threads: TRUE  
+[0.677s] -- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+[0.692s] -- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.767s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[0.812s] -- Configuring done
+[0.822s] -- Generating done
+[0.827s] -- Build files have been written to: /home/mios/tf2_homework/build/tf2_homework
+[0.830s] Invoked command in '/home/mios/tf2_homework/build/tf2_homework' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mios/tf2_homework -DCMAKE_INSTALL_PREFIX=/home/mios/tf2_homework/install/tf2_homework
+[0.832s] Invoking command in '/home/mios/tf2_homework/build/tf2_homework': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mios/tf2_homework/build/tf2_homework -- -j2 -l2
+[0.853s] [ 16%] [32mBuilding CXX object CMakeFiles/dynamic_tf.dir/src/dynamic_tf.cpp.o[0m
+[0.853s] [ 33%] [32mBuilding CXX object CMakeFiles/static_tf.dir/src/static_tf.cpp.o[0m
+[3.566s] [ 50%] [32m[1mLinking CXX executable static_tf[0m
+[3.796s] [ 50%] Built target static_tf
+[3.808s] [ 66%] [32mBuilding CXX object CMakeFiles/listener_tf.dir/src/listener_tf.cpp.o[0m
+[5.677s] [ 83%] [32m[1mLinking CXX executable dynamic_tf[0m
+[5.927s] [ 83%] Built target dynamic_tf
+[7.432s] [100%] [32m[1mLinking CXX executable listener_tf[0m
+[7.624s] [100%] Built target listener_tf
+[7.630s] Invoked command in '/home/mios/tf2_homework/build/tf2_homework' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mios/tf2_homework/build/tf2_homework -- -j2 -l2
+[7.633s] Invoking command in '/home/mios/tf2_homework/build/tf2_homework': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mios/tf2_homework/build/tf2_homework
+[7.637s] -- Install configuration: ""
+[7.639s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/static_tf
+[7.639s] -- Set runtime path of "/home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/static_tf" to ""
+[7.640s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/dynamic_tf
+[7.640s] -- Set runtime path of "/home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/dynamic_tf" to ""
+[7.640s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/listener_tf
+[7.641s] -- Set runtime path of "/home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/listener_tf" to ""
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/package_run_dependencies/tf2_homework
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/parent_prefix_path/tf2_homework
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.sh
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.dsv
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.sh
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.dsv
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.bash
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.sh
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.zsh
+[7.641s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.dsv
+[7.642s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.dsv
+[7.642s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/packages/tf2_homework
+[7.642s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig.cmake
+[7.642s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig-version.cmake
+[7.642s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.xml
+[7.643s] Invoked command in '/home/mios/tf2_homework/build/tf2_homework' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mios/tf2_homework/build/tf2_homework

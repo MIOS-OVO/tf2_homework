@@ -1,0 +1,6 @@
+Invoking command in '/home/mios/tf2_homework/build/tf2_homework': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mios/tf2_homework -DCMAKE_INSTALL_PREFIX=/home/mios/tf2_homework/install/tf2_homework
+Invoked command in '/home/mios/tf2_homework/build/tf2_homework' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mios/tf2_homework -DCMAKE_INSTALL_PREFIX=/home/mios/tf2_homework/install/tf2_homework
+Invoking command in '/home/mios/tf2_homework/build/tf2_homework': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mios/tf2_homework/build/tf2_homework -- -j2 -l2
+Invoked command in '/home/mios/tf2_homework/build/tf2_homework' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mios/tf2_homework/build/tf2_homework -- -j2 -l2
+Invoking command in '/home/mios/tf2_homework/build/tf2_homework': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mios/tf2_homework/build/tf2_homework
+Invoked command in '/home/mios/tf2_homework/build/tf2_homework' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mios/tf2_homework/build/tf2_homework

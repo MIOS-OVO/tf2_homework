@@ -1,0 +1,29 @@
+[0.019s] Invoking command in '/home/mios/tf2_homework/build/tf2_homework': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mios/tf2_homework/build/tf2_homework -- -j2 -l2
+[0.082s] [35m[1mConsolidate compiler generated dependencies of target dynamic_tf[0m
+[0.086s] [35m[1mConsolidate compiler generated dependencies of target static_tf[0m
+[0.099s] [ 33%] Built target dynamic_tf
+[0.104s] [ 66%] Built target static_tf
+[0.110s] [35m[1mConsolidate compiler generated dependencies of target listener_tf[0m
+[0.122s] [100%] Built target listener_tf
+[0.135s] Invoked command in '/home/mios/tf2_homework/build/tf2_homework' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mios/tf2_homework/build/tf2_homework -- -j2 -l2
+[0.143s] Invoking command in '/home/mios/tf2_homework/build/tf2_homework': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mios/tf2_homework/build/tf2_homework
+[0.150s] -- Install configuration: ""
+[0.150s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/static_tf
+[0.151s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/dynamic_tf
+[0.151s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/listener_tf
+[0.151s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/package_run_dependencies/tf2_homework
+[0.151s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/parent_prefix_path/tf2_homework
+[0.151s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.sh
+[0.152s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.dsv
+[0.153s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.sh
+[0.155s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.dsv
+[0.155s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.bash
+[0.155s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.sh
+[0.155s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.zsh
+[0.155s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.dsv
+[0.155s] -- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.dsv
+[0.155s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/packages/tf2_homework
+[0.155s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig.cmake
+[0.155s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig-version.cmake
+[0.155s] -- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.xml
+[0.159s] Invoked command in '/home/mios/tf2_homework/build/tf2_homework' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mios/tf2_homework/build/tf2_homework

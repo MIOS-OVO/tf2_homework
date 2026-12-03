@@ -1,0 +1,67 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/mios/tf2_homework/build/tf2_homework
+[ 16%] [32mBuilding CXX object CMakeFiles/dynamic_tf.dir/src/dynamic_tf.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/static_tf.dir/src/static_tf.cpp.o[0m
+[ 50%] [32m[1mLinking CXX executable static_tf[0m
+[ 50%] Built target static_tf
+[ 66%] [32mBuilding CXX object CMakeFiles/listener_tf.dir/src/listener_tf.cpp.o[0m
+[ 83%] [32m[1mLinking CXX executable dynamic_tf[0m
+[ 83%] Built target dynamic_tf
+[100%] [32m[1mLinking CXX executable listener_tf[0m
+[100%] Built target listener_tf
+-- Install configuration: ""
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/static_tf
+-- Set runtime path of "/home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/static_tf" to ""
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/dynamic_tf
+-- Set runtime path of "/home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/dynamic_tf" to ""
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/listener_tf
+-- Set runtime path of "/home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/listener_tf" to ""
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/package_run_dependencies/tf2_homework
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/parent_prefix_path/tf2_homework
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.sh
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.dsv
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.sh
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.dsv
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.bash
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.sh
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.zsh
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.dsv
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.dsv
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/packages/tf2_homework
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig.cmake
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig-version.cmake
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.xml

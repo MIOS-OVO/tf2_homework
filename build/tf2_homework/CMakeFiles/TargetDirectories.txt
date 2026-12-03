@@ -1,0 +1,12 @@
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/uninstall.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/tf2_homework_uninstall.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/static_tf.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/dynamic_tf.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/listener_tf.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/test.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/edit_cache.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/rebuild_cache.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/list_install_components.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/install.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/install/local.dir
+/home/mios/tf2_homework/build/tf2_homework/CMakeFiles/install/strip.dir

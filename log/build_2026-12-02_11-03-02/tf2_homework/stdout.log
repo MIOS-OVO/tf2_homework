@@ -1,0 +1,25 @@
+[35m[1mConsolidate compiler generated dependencies of target dynamic_tf[0m
+[35m[1mConsolidate compiler generated dependencies of target static_tf[0m
+[ 33%] Built target dynamic_tf
+[ 66%] Built target static_tf
+[35m[1mConsolidate compiler generated dependencies of target listener_tf[0m
+[100%] Built target listener_tf
+-- Install configuration: ""
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/static_tf
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/dynamic_tf
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/listener_tf
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/package_run_dependencies/tf2_homework
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/parent_prefix_path/tf2_homework
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.sh
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.dsv
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.sh
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.dsv
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.bash
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.sh
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.zsh
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.dsv
+-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.dsv
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/packages/tf2_homework
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig.cmake
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig-version.cmake
+-- Up-to-date: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.xml

@@ -1,0 +1,157 @@
+[0.000000] (-) TimerEvent: {}
+[0.000219] (tf2_homework) JobQueued: {'identifier': 'tf2_homework', 'dependencies': OrderedDict()}
+[0.000328] (tf2_homework) JobStarted: {'identifier': 'tf2_homework'}
+[0.006403] (tf2_homework) JobProgress: {'identifier': 'tf2_homework', 'progress': 'cmake'}
+[0.006747] (tf2_homework) Command: {'cmd': ['/usr/bin/cmake', '/home/mios/tf2_homework', '-DCMAKE_INSTALL_PREFIX=/home/mios/tf2_homework/install/tf2_homework'], 'cwd': '/home/mios/tf2_homework/build/tf2_homework', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mios'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/home/mios/.local/opt/VSCode-linux-arm64/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/mios/rosfresh/ros2_blocks/install/block_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mios'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.146.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/mios/.local/opt/VSCode-linux-arm64/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/mios/.local/opt/VSCode-linux-arm64/code'), ('SYSTEMD_EXEC_PID', '121659'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/mios/rosfresh/ros2_blocks/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'mios'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mios'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '3'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/1842,unix/ubuntu:/tmp/.ICE-unix/1842'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/91855b55_3952_45fb_b239_989829fc1c27'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e68c5dc28f.sock'), ('GNOME_TERMINAL_SERVICE', ':1.179'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/mios/rosfresh/ros2_blocks/install/recognized_blocks:/home/mios/rosfresh/ros2_blocks/install/block_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mios/tf2_homework/build/tf2_homework'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mios/rosfresh/ros2_blocks/install/block_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mios/rosfresh/ros2_blocks/install/recognized_blocks:/home/mios/rosfresh/ros2_blocks/install/block_interfaces:/opt/ros/humble')]), 'shell': False}
+[0.094853] (tf2_homework) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099977] (-) TimerEvent: {}
+[0.179279] (tf2_homework) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.187074] (tf2_homework) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.200146] (-) TimerEvent: {}
+[0.234516] (tf2_homework) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.237255] (tf2_homework) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.237377] (tf2_homework) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.237576] (tf2_homework) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.238804] (tf2_homework) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.273963] (tf2_homework) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.277208] (tf2_homework) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.277314] (tf2_homework) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.277565] (tf2_homework) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.280830] (tf2_homework) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300232] (-) TimerEvent: {}
+[0.347930] (tf2_homework) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.400382] (-) TimerEvent: {}
+[0.400842] (tf2_homework) StdoutLine: {'line': b'-- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.436567] (tf2_homework) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.439645] (tf2_homework) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.445114] (tf2_homework) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.451617] (tf2_homework) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.460979] (tf2_homework) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.485384] (tf2_homework) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.486881] (tf2_homework) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.500472] (-) TimerEvent: {}
+[0.525917] (tf2_homework) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.537971] (tf2_homework) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.557360] (tf2_homework) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.565691] (tf2_homework) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.600576] (-) TimerEvent: {}
+[0.609319] (tf2_homework) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.609939] (tf2_homework) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.641983] (tf2_homework) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.642510] (tf2_homework) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.677677] (tf2_homework) StdoutLine: {'line': b'-- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)\n'}
+[0.692733] (tf2_homework) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.700633] (-) TimerEvent: {}
+[0.767257] (tf2_homework) StdoutLine: {'line': b'-- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)\n'}
+[0.800720] (-) TimerEvent: {}
+[0.812770] (tf2_homework) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.822082] (tf2_homework) StdoutLine: {'line': b'-- Generating done\n'}
+[0.826885] (tf2_homework) StdoutLine: {'line': b'-- Build files have been written to: /home/mios/tf2_homework/build/tf2_homework\n'}
+[0.830401] (tf2_homework) CommandEnded: {'returncode': 0}
+[0.831873] (tf2_homework) JobProgress: {'identifier': 'tf2_homework', 'progress': 'build'}
+[0.831903] (tf2_homework) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mios/tf2_homework/build/tf2_homework', '--', '-j2', '-l2'], 'cwd': '/home/mios/tf2_homework/build/tf2_homework', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mios'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/home/mios/.local/opt/VSCode-linux-arm64/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/mios/rosfresh/ros2_blocks/install/block_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mios'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.146.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/mios/.local/opt/VSCode-linux-arm64/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/mios/.local/opt/VSCode-linux-arm64/code'), ('SYSTEMD_EXEC_PID', '121659'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/mios/rosfresh/ros2_blocks/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'mios'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mios'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '3'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/1842,unix/ubuntu:/tmp/.ICE-unix/1842'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/91855b55_3952_45fb_b239_989829fc1c27'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e68c5dc28f.sock'), ('GNOME_TERMINAL_SERVICE', ':1.179'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/mios/rosfresh/ros2_blocks/install/recognized_blocks:/home/mios/rosfresh/ros2_blocks/install/block_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mios/tf2_homework/build/tf2_homework'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mios/rosfresh/ros2_blocks/install/block_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mios/rosfresh/ros2_blocks/install/recognized_blocks:/home/mios/rosfresh/ros2_blocks/install/block_interfaces:/opt/ros/humble')]), 'shell': False}
+[0.853716] (tf2_homework) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/dynamic_tf.dir/src/dynamic_tf.cpp.o\x1b[0m\n'}
+[0.853806] (tf2_homework) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/static_tf.dir/src/static_tf.cpp.o\x1b[0m\n'}
+[0.900864] (-) TimerEvent: {}
+[1.001458] (-) TimerEvent: {}
+[1.101682] (-) TimerEvent: {}
+[1.203799] (-) TimerEvent: {}
+[1.304048] (-) TimerEvent: {}
+[1.404291] (-) TimerEvent: {}
+[1.504527] (-) TimerEvent: {}
+[1.604780] (-) TimerEvent: {}
+[1.705048] (-) TimerEvent: {}
+[1.805426] (-) TimerEvent: {}
+[1.906682] (-) TimerEvent: {}
+[2.006983] (-) TimerEvent: {}
+[2.107447] (-) TimerEvent: {}
+[2.209660] (-) TimerEvent: {}
+[2.309913] (-) TimerEvent: {}
+[2.410178] (-) TimerEvent: {}
+[2.511316] (-) TimerEvent: {}
+[2.613849] (-) TimerEvent: {}
+[2.714459] (-) TimerEvent: {}
+[2.814751] (-) TimerEvent: {}
+[2.915148] (-) TimerEvent: {}
+[3.015678] (-) TimerEvent: {}
+[3.117762] (-) TimerEvent: {}
+[3.218249] (-) TimerEvent: {}
+[3.320767] (-) TimerEvent: {}
+[3.420992] (-) TimerEvent: {}
+[3.521221] (-) TimerEvent: {}
+[3.566166] (tf2_homework) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable static_tf\x1b[0m\n'}
+[3.621341] (-) TimerEvent: {}
+[3.722667] (-) TimerEvent: {}
+[3.796716] (tf2_homework) StdoutLine: {'line': b'[ 50%] Built target static_tf\n'}
+[3.808665] (tf2_homework) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/listener_tf.dir/src/listener_tf.cpp.o\x1b[0m\n'}
+[3.822749] (-) TimerEvent: {}
+[3.924665] (-) TimerEvent: {}
+[4.025011] (-) TimerEvent: {}
+[4.125390] (-) TimerEvent: {}
+[4.227460] (-) TimerEvent: {}
+[4.328750] (-) TimerEvent: {}
+[4.429084] (-) TimerEvent: {}
+[4.529292] (-) TimerEvent: {}
+[4.629643] (-) TimerEvent: {}
+[4.730959] (-) TimerEvent: {}
+[4.831403] (-) TimerEvent: {}
+[4.931788] (-) TimerEvent: {}
+[5.032117] (-) TimerEvent: {}
+[5.132827] (-) TimerEvent: {}
+[5.234748] (-) TimerEvent: {}
+[5.335689] (-) TimerEvent: {}
+[5.436656] (-) TimerEvent: {}
+[5.537022] (-) TimerEvent: {}
+[5.637355] (-) TimerEvent: {}
+[5.677246] (tf2_homework) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable dynamic_tf\x1b[0m\n'}
+[5.737446] (-) TimerEvent: {}
+[5.838316] (-) TimerEvent: {}
+[5.927485] (tf2_homework) StdoutLine: {'line': b'[ 83%] Built target dynamic_tf\n'}
+[5.938951] (-) TimerEvent: {}
+[6.039679] (-) TimerEvent: {}
+[6.139921] (-) TimerEvent: {}
+[6.240224] (-) TimerEvent: {}
+[6.340678] (-) TimerEvent: {}
+[6.440913] (-) TimerEvent: {}
+[6.541405] (-) TimerEvent: {}
+[6.641782] (-) TimerEvent: {}
+[6.742270] (-) TimerEvent: {}
+[6.843816] (-) TimerEvent: {}
+[6.944572] (-) TimerEvent: {}
+[7.044905] (-) TimerEvent: {}
+[7.145181] (-) TimerEvent: {}
+[7.245457] (-) TimerEvent: {}
+[7.346585] (-) TimerEvent: {}
+[7.432383] (tf2_homework) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable listener_tf\x1b[0m\n'}
+[7.446667] (-) TimerEvent: {}
+[7.546973] (-) TimerEvent: {}
+[7.624575] (tf2_homework) StdoutLine: {'line': b'[100%] Built target listener_tf\n'}
+[7.629778] (tf2_homework) CommandEnded: {'returncode': 0}
+[7.630489] (tf2_homework) JobProgress: {'identifier': 'tf2_homework', 'progress': 'install'}
+[7.633648] (tf2_homework) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/mios/tf2_homework/build/tf2_homework'], 'cwd': '/home/mios/tf2_homework/build/tf2_homework', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mios'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/home/mios/.local/opt/VSCode-linux-arm64/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/mios/rosfresh/ros2_blocks/install/block_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mios'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.146.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/mios/.local/opt/VSCode-linux-arm64/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/mios/.local/opt/VSCode-linux-arm64/code'), ('SYSTEMD_EXEC_PID', '121659'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/mios/rosfresh/ros2_blocks/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'mios'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mios'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '3'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/1842,unix/ubuntu:/tmp/.ICE-unix/1842'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/91855b55_3952_45fb_b239_989829fc1c27'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e68c5dc28f.sock'), ('GNOME_TERMINAL_SERVICE', ':1.179'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/mios/rosfresh/ros2_blocks/install/recognized_blocks:/home/mios/rosfresh/ros2_blocks/install/block_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mios/tf2_homework/build/tf2_homework'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mios/rosfresh/ros2_blocks/install/block_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mios/rosfresh/ros2_blocks/install/recognized_blocks:/home/mios/rosfresh/ros2_blocks/install/block_interfaces:/opt/ros/humble')]), 'shell': False}
+[7.637420] (tf2_homework) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.639755] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/static_tf\n'}
+[7.639806] (tf2_homework) StdoutLine: {'line': b'-- Set runtime path of "/home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/static_tf" to ""\n'}
+[7.639827] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/dynamic_tf\n'}
+[7.639844] (tf2_homework) StdoutLine: {'line': b'-- Set runtime path of "/home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/dynamic_tf" to ""\n'}
+[7.639861] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/listener_tf\n'}
+[7.640835] (tf2_homework) StdoutLine: {'line': b'-- Set runtime path of "/home/mios/tf2_homework/install/tf2_homework/lib/tf2_homework/listener_tf" to ""\n'}
+[7.640906] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/package_run_dependencies/tf2_homework\n'}
+[7.640944] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/parent_prefix_path/tf2_homework\n'}
+[7.641019] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.sh\n'}
+[7.641292] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/ament_prefix_path.dsv\n'}
+[7.641348] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.sh\n'}
+[7.641543] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/environment/path.dsv\n'}
+[7.641580] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.bash\n'}
+[7.641694] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.sh\n'}
+[7.641733] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.zsh\n'}
+[7.641814] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/local_setup.dsv\n'}
+[7.641842] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.dsv\n'}
+[7.641937] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/ament_index/resource_index/packages/tf2_homework\n'}
+[7.642033] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig.cmake\n'}
+[7.642055] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/cmake/tf2_homeworkConfig-version.cmake\n'}
+[7.642085] (tf2_homework) StdoutLine: {'line': b'-- Installing: /home/mios/tf2_homework/install/tf2_homework/share/tf2_homework/package.xml\n'}
+[7.642982] (tf2_homework) CommandEnded: {'returncode': 0}
+[7.647538] (-) TimerEvent: {}
+[7.651791] (tf2_homework) JobEnded: {'identifier': 'tf2_homework', 'rc': 0}
+[7.652025] (-) EventReactorShutdown: {}
